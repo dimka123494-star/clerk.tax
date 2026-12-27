@@ -35,3 +35,7 @@
 
 # --- Інше ---
 /polityka-konfidentsiynosti.html   /polityka-konfidentsiynosti   301!
+
+# Google вигадав адресу з тексту «грн/міс» — ведемо на головну
+/міс                               /                             301!
+/%D0%BC%D1%96%D1%81                /                             301!
